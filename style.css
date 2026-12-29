@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17152f, #32215a);
+    color: white;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+header h1 {
+    color: #c4a5ff;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ddd4f5;
+}
+
+.calculator {
+    background: #211c3b;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #59458a;
+}
+
+.calculator h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #77649d;
+    border-radius: 9px;
+    background: #332b50;
+    color: white;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #c4bad8;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #9b70ed;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7b50d0;
+    transform: translateY(-2px);
+}
+
+#result {
+    margin-top: 25px;
+    padding: 22px;
+    text-align: center;
+    background: #332b50;
+    border-radius: 12px;
+}
+
+#result[hidden] {
+    display: none;
+}
+
+#percentage {
+    color: #c4a5ff;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+#status, #advice {
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+#error {
+    color: #ff9999;
+    margin-top: 15px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #cfc3e8;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .calculator {
+        padding: 22px 17px;
+    }
+}
